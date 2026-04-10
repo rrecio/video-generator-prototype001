@@ -1,0 +1,13 @@
+defaults:
+  output:
+    fps: 30
+    resolution:
+      width: 1920
+      height: 1080
+    format: mp4
+  pipeline:
+    # Keep creative stages low-concurrency on Apple Silicon to avoid memory thrash.
+    max_parallel_llm_jobs: 1
+    max_parallel_stt_jobs: 1
+    max_parallel_ffmpeg_jobs: 1
+

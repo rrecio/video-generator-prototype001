@@ -1,0 +1,10 @@
+ollama:
+  # Stage -> model id mapping.
+  # These ids must exist in your local Ollama registry.
+  stages:
+    script_planner:  "gemma3n:latest"
+    scene_planner:   "gemma3n:latest"
+    validator:       "gemma3n:latest"
+    script_writer:   "gemma3n:latest"
+    style_enforcer:  "gemma3n:latest"
+

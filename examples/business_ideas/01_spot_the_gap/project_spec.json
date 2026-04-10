@@ -1,0 +1,22 @@
+{
+  "spec_version": "v1",
+  "project_id": "spot_the_gap",
+  "brief": "Produce a documentary-style narrated explainer video titled 'How to Spot a Market Gap Before Anyone Else'. The audience is aspiring entrepreneurs who want practical, actionable techniques to find unmet market needs.\n\nCover these topics in order:\n1. Opening hook: most failed businesses solve a problem nobody cared about — the real opportunity is finding the invisible friction that people tolerate every day without realizing there is a better way.\n2. The 'Frustration Diary' technique: spend one week writing down every moment you mutter 'there has to be a better way' — commuting, shopping, waiting, managing — those moments are raw business ideas.\n3. Reddit and review mining: search one-star reviews on Amazon and Reddit r/mildlyinfuriating threads for recurring complaints about existing products — that gap between what exists and what people wish existed is a product brief.\n4. The Proxy Customer interview: find 5 people who buy work-arounds — duct tape solutions, Excel sheets doing the job of software, freelancers hired to do tasks that software should handle — and interview them on what they are patching over.\n5. Underserved demographics: established markets always have segments that were built for someone else — left-handed tools, software with no accessibility mode, financial products that ignore gig workers — pick a segment and ask what is missing.\n6. The 'Too Small for Big Companies' filter: look for niches with 50–500k potential customers that are too small for a public company to care about but large enough for a founder to build a $1M–$10M business.\n7. Closing synthesis: combine a frustrated niche, a specific repeated complaint, and a proxy workaround — if all three align, you have a signal worth investigating.",
+  "constraints": {
+    "language": "en",
+    "tone": "professional-educational",
+    "style": "documentary",
+    "target_duration_s": 105,
+    "aspect_ratio": "16:9",
+    "max_scenes": 7,
+    "seed": 11
+  },
+  "output": {
+    "resolution": {
+      "width": 1920,
+      "height": 1080
+    },
+    "fps": 30,
+    "format": "mp4"
+  }
+}

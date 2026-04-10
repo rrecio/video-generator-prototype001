@@ -1,0 +1,2 @@
+# STT provider package marker
+

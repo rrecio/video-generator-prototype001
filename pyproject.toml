@@ -1,0 +1,63 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "video-generator-prototype001"
+version = "0.1.0"
+description = "Offline-first AI video production template (Ollama + local tools)."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = [
+  "pydantic>=2.7,<3",
+  "typer>=0.12,<1",
+  "PyYAML>=6,<7",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8,<9",
+]
+image = [
+  "huggingface_hub>=0.25,<1",
+]
+diffusers = [
+  "torch>=2.1",
+  "diffusers>=0.27,<1",
+  "transformers>=4.38,<5",
+  "accelerate>=0.27,<1",
+  "Pillow>=10,<12",
+]
+pillow_slide = [
+  "Pillow>=11,<12",
+]
+piper = [
+  "piper-tts>=1.4",
+]
+kokoro = [
+  "kokoro>=0.7",
+  "soundfile>=0.12",
+]
+elevenlabs = [
+  "requests>=2.31",
+]
+replicate = [
+  "replicate>=0.22",
+  "requests>=2.31",
+]
+hf_space = [
+  "gradio_client>=0.9",
+]
+transparent_avatar = [
+  "rembg>=2.0",
+  "Pillow>=10,<12",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+

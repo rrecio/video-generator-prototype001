@@ -1,0 +1,22 @@
+{
+  "spec_version": "v1",
+  "project_id": "trend_surfing",
+  "brief": "Create a forward-looking, visually rich video titled 'Riding the Wave: How to Find Business Ideas in Emerging Trends'. The video should feel like a strategy briefing from a venture capitalist, data-driven and bold. Audience: founders and product managers who want to build something timely, not just timeless.\n\nCover these topics in order:\n1. The 'Wave' analogy: great businesses are not just good ideas — they are good ideas timed to a structural shift; riding a wave is not cheating, it is leverage — surfing beats rowing.\n2. How to spot a structural shift early: three signals to watch — (a) a new enabling technology dropping in cost by 10x, (b) a regulation or deregulation changing who can participate in a market, (c) a demographic cohort entering or exiting a life stage at scale.\n3. The AI infrastructure wave: the cost of intelligence dropped 1000x between 2020 and 2025 — every workflow that previously required a human expert now has a software alternative; list 5 categories: legal review, medical triage, financial advice, content creation, code generation.\n4. The longevity economy wave: 800 million people will be over 65 by 2030 — they have savings, they have time, they have unmet needs in mobility, social connection, health monitoring, and financial planning that today's products ignore.\n5. The remote-first infrastructure wave: distributed teams created permanent demand for async tools, global payroll solutions, co-working discovery, mental health support for isolated workers, and time-zone-aware scheduling — this wave is still early.\n6. How to position on a trend without being dependent on it: build on the trend for distribution, but solve a problem that would exist without it — trend-dependent companies die when the trend fades; trend-accelerated companies survive.\n7. Closing: pick the wave you would be most excited to study for 10 years, find the underserved customer on that wave, and build the thing that makes their life obviously better.",
+  "constraints": {
+    "language": "en",
+    "tone": "bold-strategic",
+    "style": "documentary",
+    "target_duration_s": 120,
+    "aspect_ratio": "16:9",
+    "max_scenes": 7,
+    "seed": 44
+  },
+  "output": {
+    "resolution": {
+      "width": 1920,
+      "height": 1080
+    },
+    "fps": 30,
+    "format": "mp4"
+  }
+}

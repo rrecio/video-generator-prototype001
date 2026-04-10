@@ -1,0 +1,22 @@
+{
+  "spec_version": "v1",
+  "project_id": "jtbd_framework",
+  "brief": "Produce a precise, framework-driven explainer video titled 'Jobs to Be Done: The Business Idea Framework Used by Apple, Intercom, and IDEO'. This is an educational deep-dive; the tone should be clear, intellectual, and example-rich. Audience: product managers, startup founders, and MBA students.\n\nCover these topics in order:\n1. The origin story: Clayton Christensen noticed that people do not buy products — they 'hire' products to do a job they need done; the famous example is the milkshake purchased for a morning commute — the job was 'keep me occupied and not hungry during a boring drive', not 'satisfy a craving for dairy'.\n2. Functional, emotional, and social jobs: every job has three dimensions — (a) functional: the practical task to accomplish, (b) emotional: how the customer wants to feel, (c) social: how the customer wants to be perceived by others — great products address all three.\n3. How to uncover jobs through switch interviews: interview people who recently switched products or hired a new solution — ask what triggered the switch, what they were doing before, what the 'last straw' moment was — the answers reveal the actual job, not the stated preference.\n4. Applying JTBD to business ideation: choose a job that is large (many people need it done), poorly served (existing solutions have major compromises), and stable (the job existed 20 years ago and will exist 20 years from now).\n5. JTBD in practice — two case studies: (a) Airbnb hired instead of hotels for the job 'belong somewhere, not just sleep somewhere'; (b) Notion hired instead of Evernote/Google Docs for the job 'think in a flexible space that grows with my team'.\n6. The job statement formula: 'When [situation], I want to [motivation], so I can [expected outcome]' — write 5 job statements for a target customer and rank them by frequency and dissatisfaction.\n7. Closing: the best business ideas are not clever inventions — they are better answers to jobs people have always needed done; find the job, then design the hire.",
+  "constraints": {
+    "language": "en",
+    "tone": "intellectual-educational",
+    "style": "documentary",
+    "target_duration_s": 105,
+    "aspect_ratio": "16:9",
+    "max_scenes": 7,
+    "seed": 55
+  },
+  "output": {
+    "resolution": {
+      "width": 1920,
+      "height": 1080
+    },
+    "fps": 30,
+    "format": "mp4"
+  }
+}

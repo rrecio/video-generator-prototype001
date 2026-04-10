@@ -1,0 +1,22 @@
+{
+  "spec_version": "v1",
+  "project_id": "lean_validation",
+  "brief": "Create a fast-paced, practical tutorial video titled 'Test Your Business Idea in 7 Days Without Writing a Single Line of Code'. Target audience: people who have an idea but are afraid to waste months building something nobody wants.\n\nCover these topics in order:\n1. The 'Build Trap': most founders spend 6–18 months building before talking to customers — the lean approach inverts this by making validation cheaper than development.\n2. Day 1 — Write the Fake Landing Page: describe the product as if it already exists, include pricing, include a 'Join Waitlist' button. Tools: Carrd, Notion, or even a Google Doc shared publicly.\n3. Day 2-3 — Run $50 of Paid Traffic: a single Facebook or TikTok ad with $25–50 budget directed at the landing page reveals whether strangers click, read, and convert — real signal, no product needed.\n4. Day 4 — The Concierge MVP: for the first 5–10 signups, deliver the value promise manually and personally — if it is a scheduling tool, do the scheduling by hand over WhatsApp; if it is an AI report, write the report yourself. Manual delivery surfaces what the product actually needs to do.\n5. Day 5-6 — Willingness to Pay interview: schedule a 20-minute video call with 5 people from the waitlist and ask 'If this existed tomorrow and cost $X per month, would you pay for it?' — watch for hesitation, not just yes/no.\n6. Day 7 — Decision framework: if fewer than 3 of 10 page visitors convert to waitlist, the messaging is wrong; if fewer than 2 of 5 interviewees would pay, the problem is wrong; if both convert, start building.\n7. Closing: validation is not about getting permission — it is about buying back months of your life before you spend them on the wrong thing.",
+  "constraints": {
+    "language": "en",
+    "tone": "energetic-practical",
+    "style": "tutorial",
+    "target_duration_s": 90,
+    "aspect_ratio": "16:9",
+    "max_scenes": 7,
+    "seed": 22
+  },
+  "output": {
+    "resolution": {
+      "width": 1920,
+      "height": 1080
+    },
+    "fps": 30,
+    "format": "mp4"
+  }
+}

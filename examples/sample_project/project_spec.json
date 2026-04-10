@@ -1,0 +1,22 @@
+{
+  "spec_version": "v1",
+  "project_id": "sample_launch_video",
+  "brief": "Create a cinematic launch teaser for an offline-first AI video generation tool. The tone is bold and minimal — no voice-over narration, just a sequence of powerful visual statements.\n\nCover these scenes in order:\n1. Opening — the problem: developers waste days stitching together video tools. A single command should be all it takes.\n2. The pipeline: one JSON spec goes in. A rendered MP4 comes out. Show the clean, inevitable flow.\n3. What makes it different: fully offline, Apple Silicon native, swappable providers — no cloud lock-in, no API keys required to get started.\n4. Call to action: clone it, write a spec, run the pipeline. Ship your first AI video today.",
+  "constraints": {
+    "language": "en",
+    "tone": "cinematic",
+    "style": "minimal",
+    "target_duration_s": 30,
+    "aspect_ratio": "16:9",
+    "max_scenes": 4,
+    "seed": 42
+  },
+  "output": {
+    "resolution": {
+      "width": 1920,
+      "height": 1080
+    },
+    "fps": 30,
+    "format": "mp4"
+  }
+}

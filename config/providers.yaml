@@ -1,0 +1,20 @@
+providers:
+  llm:
+    engine: ollama
+    base_url: "http://localhost:11434"
+    timeout_s: 180
+  tts:
+    engine: piper
+    piper_bin: "piper"
+    model_path: null
+    default_voice_profile: "default"
+  stt:
+    engine: whisper_local
+    enabled: false
+    model_size: "small"
+  render:
+    engine: ffmpeg
+    ffmpeg_bin: "ffmpeg"
+    draft_video_codec: "libx264"
+    draft_audio_codec: "aac"
+

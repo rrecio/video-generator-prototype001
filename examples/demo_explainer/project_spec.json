@@ -1,0 +1,22 @@
+{
+  "spec_version": "v1",
+  "project_id": "demo_explainer",
+  "brief": "Produce a professional narrated explainer video for 'video-generator-prototype001', an offline-first AI video production pipeline. The video should walk developers through the full pipeline in an approachable, educational tone.\n\nCover these topics in order:\n1. Introduction: what the tool is — a local pipeline that turns a single project_spec.json into a rendered MP4 video using only local AI models and open-source tools.\n2. The full pipeline stages: project_spec → LLM generates script → LLM generates scene plan with visual prompts → Piper neural TTS narration → Pillow subtitle overlays → timeline assembly → FFmpeg render.\n3. LLM scripting with Ollama: runs locally using gemma3, llama3, or any compatible model — generates script and per-scene visual descriptions.\n4. Audio narration: Piper neural TTS (en_US-lessac-medium) produces studio-quality narration; audio duration drives the timeline; ElevenLabs cloud TTS also supported.\n5. AI visuals: diffusers library runs SDXL Turbo on Apple Silicon MPS to generate one cinematic background image per scene; scene prompts are optimised for SDXL's 77-token limit; Ken Burns camera motion (zoom in/out, pan) added via FFmpeg zoompan filter.\n6. Subtitles: per-cue subtitle PNGs generated with Pillow and composited via FFmpeg overlay filter — works without libass.\n7. Talking-head avatar: SadTalkerAutoClient auto-clones SadTalker, downloads model weights, and generates lip-synced avatar clips on Apple Silicon MPS — composited as a picture-in-picture overlay.\n8. Swappable provider architecture: all providers are ABC interfaces — swap Ollama for any LLM, swap Piper for ElevenLabs, swap SDXL for FLUX via HF Inference, swap SadTalker for D-ID or Replicate — one command changes everything.",
+  "constraints": {
+    "language": "en",
+    "tone": "professional-educational",
+    "style": "documentary",
+    "target_duration_s": 90,
+    "aspect_ratio": "16:9",
+    "max_scenes": 8,
+    "seed": 7
+  },
+  "output": {
+    "resolution": {
+      "width": 1920,
+      "height": 1080
+    },
+    "fps": 30,
+    "format": "mp4"
+  }
+}

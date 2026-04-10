@@ -1,0 +1,23 @@
+# Generated artifacts
+artifacts/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# SadTalker local weights (downloaded on first run)
+~/.local/share/sadtalker/
+
+# macOS
+.DS_Store
+
+# Editor
+.idea/
+.vscode/
+*.swp

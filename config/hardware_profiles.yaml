@@ -1,0 +1,22 @@
+hardware_profiles:
+  "16gb":
+    stt_model_hint: "small"
+    ollama_keep_alive_s: 60
+    max_parallel_llm_jobs: 1
+    max_parallel_stt_jobs: 1
+    max_parallel_ffmpeg_jobs: 1
+
+  "32gb":
+    stt_model_hint: "medium"
+    ollama_keep_alive_s: 120
+    max_parallel_llm_jobs: 1
+    max_parallel_stt_jobs: 1
+    max_parallel_ffmpeg_jobs: 1
+
+  "64gb":
+    stt_model_hint: "large"
+    ollama_keep_alive_s: 180
+    max_parallel_llm_jobs: 2
+    max_parallel_stt_jobs: 1
+    max_parallel_ffmpeg_jobs: 2
+

@@ -1,0 +1,22 @@
+{
+  "spec_version": "v1",
+  "project_id": "skill_to_startup",
+  "brief": "Create a motivational, story-driven short video titled 'You Already Have the Business Idea — It Is Called Your Career'. This is a punchy, inspiring piece for people who feel they have no original ideas but who have years of professional expertise they are undervaluing. Keep it tight and high-energy.\n\nCover these topics in order:\n1. The expertise blindspot: we undervalue what we know because we know it — skills that took you 5 years to develop feel obvious to you but are genuinely rare and valuable to someone who doesn't have them.\n2. The skill audit: list every tool, process, domain, and relationship you have built in your career — this is your unfair advantage inventory; a designer who knows healthcare compliance is not 'just a designer'.\n3. Three business models from a single skill: (a) consulting or fractional work — sell hours of your expertise directly; (b) productized service — package the same deliverable at a fixed price for a repeatable customer; (c) software or course — codify the expertise into something that scales without your time.\n4. Finding your first 3 customers: do not pitch to the world — message 3 former colleagues, managers, or clients who already trust your expertise and ask if they have a specific problem you could help solve this month.\n5. The bridge strategy: start the business as a side project while employed — use evenings and weekends to land your first $1,000 in revenue; quitting without revenue is a leap of faith; quitting with 3 paying customers is a business decision.\n6. Closing: the idea is not the scarce resource — your specific combination of domain knowledge, relationships, and credibility is what nobody else has; start there.",
+  "constraints": {
+    "language": "en",
+    "tone": "motivational-direct",
+    "style": "cinematic",
+    "target_duration_s": 75,
+    "aspect_ratio": "16:9",
+    "max_scenes": 6,
+    "seed": 66
+  },
+  "output": {
+    "resolution": {
+      "width": 1920,
+      "height": 1080
+    },
+    "fps": 30,
+    "format": "mp4"
+  }
+}

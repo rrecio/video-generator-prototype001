@@ -1,0 +1,22 @@
+{
+  "spec_version": "v1",
+  "project_id": "problem_first_ideation",
+  "brief": "Produce an engaging, conversational video titled 'The Problem-First Method: How to Turn Daily Frustrations into Business Ideas'. Tone should feel like a smart friend giving real talk advice, not a lecture. Audience: working professionals aged 25-40 thinking about their first side project.\n\nCover these topics in order:\n1. Introduction — the wrong question is 'what business should I start?'; the right question is 'what problem do I encounter repeatedly that I would pay to make disappear?'\n2. Your own industry is a goldmine: the 10 years of context you have from working in a field is an unfair advantage — you know the broken workflows, the vendor gaps, the compliance pain that outsiders cannot see.\n3. The 'pay someone to do it' signal: if you are already paying a freelancer or an agency to solve something for you, that is a business idea in disguise — what would a product version of that freelancer look like?\n4. The 'I built this for myself' pattern: Basecamp was built because 37signals needed a project manager; Slack was built because Tiny Speck needed internal chat; Notion was built for its own founder — make the thing you wish existed.\n5. Talking to people in your network: reach out to 10 people in adjacent roles and ask what they spent money on in the last 90 days that felt expensive relative to the value delivered — high-spend, low-satisfaction is a business opportunity.\n6. Filtering for founder-market fit: choose problems where your lived experience gives you credibility with early customers, access to distribution channels, and patience to stay in the problem for 5 years.\n7. Call to action: open a notes app right now and write one sentence starting with 'I wish someone made a...' — that sentence is where to start.",
+  "constraints": {
+    "language": "en",
+    "tone": "conversational-motivational",
+    "style": "vlog",
+    "target_duration_s": 90,
+    "aspect_ratio": "16:9",
+    "max_scenes": 7,
+    "seed": 33
+  },
+  "output": {
+    "resolution": {
+      "width": 1920,
+      "height": 1080
+    },
+    "fps": 30,
+    "format": "mp4"
+  }
+}
